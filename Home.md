@@ -3,6 +3,7 @@
 My name is Matea Maurice and I am a fourth-year biochemistry specialist. 
 
 My Github username: MAM122
+
 My BCB420 repository: [https://github.com/bcb420-2024/Matea_Maurice.git](https://github.com/bcb420-2024/Matea_Maurice.git) 
 
 ## Journal Entries
