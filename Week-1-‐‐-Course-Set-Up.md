@@ -1,0 +1,1 @@
+I submitted an issue and began working on my first wiki journal entry.
