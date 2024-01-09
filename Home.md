@@ -7,3 +7,5 @@ My Github username: MAM122
 My BCB420 repository: [https://github.com/bcb420-2024/Matea_Maurice.git](https://github.com/bcb420-2024/Matea_Maurice.git) 
 
 ## Journal Entries
+
+[Entry 1: Course set-up](https://github.com/bcb420-2024/Matea_Maurice/wiki/Entry-1:-Course-Set-Up)
