@@ -13,6 +13,14 @@ Date Finished:
 
 ## Procedure 
 
+**Using Wiki on GitHub**
+I submitted an issue and was added to the BCB420 repository: [https://github.com/bcb420-2024/Matea_Maurice.git](https://github.com/bcb420-2024/Matea_Maurice.git). I then began working on my first wiki journal entry and got comfortable with how to use wiki. To edit the current page you are on, click "edit" and to make a new page, click "new page".
+
+**Learning about Docker**
+This lecture I learned about Docker. It is provides a controlled environment, so if you are running your code on two different computers using docker, you won't run into the issue of your code working on one device and not the other. In addition, if you change the dockerfile and add in a new package, then you can see if your results are still as expected. If they have changed due to the new package you installed, you can still retrieve the older version of your pipeline. Therefore, docker is useful to mitigate the issues that arise with having to install new updates and versions of R. 
+
+**Setting up Docker**
+After learning about the importance of Docker, I set up the application on my computer. 
 
 
 ## Conclusion and Future Directions
