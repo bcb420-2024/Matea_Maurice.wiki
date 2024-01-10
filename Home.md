@@ -1,6 +1,6 @@
 # Information
 
-Welcome to my BCB420 course journal! My name is Matea Maurice and I am a fourth-year Biochemistry specialist. You can contact me at: [matea.maurice@mail.utoronto.ca](matea.maurice@mail.utoronto.ca) 
+Welcome to my BCB420 Course Journal! My name is Matea Maurice and I am a fourth-year Biochemistry specialist. You can contact me at: [matea.maurice@mail.utoronto.ca](matea.maurice@mail.utoronto.ca) 
 
 My Github username: MAM122
 
