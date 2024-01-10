@@ -22,7 +22,7 @@ This lecture I learned about Docker. It is provides a controlled environment, so
 **Setting up Docker**
 After learning about the importance of Docker, I set up the application on my computer. I installed docker desktop and I made an account with the username MAM122. Since I am using Windows, I changed (pwd) to {PWD} to make the container in docker: docker run -e PASSWORD=changeit  -v "${PWD}":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024. I opened docker desktop, then in Windows Powershell (command line) I typed in cd [path] and replaced path with the path to the directory I will keep all my code for BCB420. Then, I pasted that line of code(docker run [...]) and successfully created the container in docker. A pop-up did appear and I just clicked allow access to all. 
 
-I opened chrome and typed localhost:8787. I found that there were no files under projects. 
+I opened chrome and typed localhost:8787. I found that there were no files under projects. I also found that the tag for the container was Winter 2022 not Winter 2024. 
 
 
 
