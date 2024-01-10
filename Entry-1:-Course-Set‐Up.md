@@ -26,6 +26,9 @@ I opened chrome and typed localhost:8787. I found that there were no files under
 
 
 
+Notes: To stop the container, go onto powershell, type docker container ls, then docker container stop ID
+
+
 ## Conclusion and Future Directions
 
 
