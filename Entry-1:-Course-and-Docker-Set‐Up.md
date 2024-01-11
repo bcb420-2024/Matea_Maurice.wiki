@@ -27,7 +27,7 @@ After learning about the importance of Docker, I set up the application on my co
 >`docker run -e PASSWORD=changeit  -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024. `
 * Note that there are no quotation marks around {PWD}! 
 * I successfully created the new container and image from the bcb420 Dockerfile
-* Make sure that the container is running, then open Chrome and search `localhost:8787`
+* Make sure that the container is running, then open Chrome and search **localhost:8787**
 
 I followed the tutorial during the lecture: 
 * I saved an edited test.rmd file in projects in the Rstudio file browser
