@@ -5,11 +5,11 @@ My objective is to set up my GitHub and Docker accounts for BCB420. I will also 
 ## Timeline
 Estimated time to complete: Two days
 
-Actual time taken to complete:
+Actual time taken to complete: Around one day
 
 Date started: January 9th, 2024
 
-Date Finished: 
+Date Finished: January 10th, 2024
 
 ## Procedure 
 
