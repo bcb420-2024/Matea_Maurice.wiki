@@ -22,7 +22,7 @@ This lecture I learned about Docker. It provides a controlled environment, so if
 **Setting up Docker**
 After learning about the importance of Docker, I set up the application on my computer. I installed docker desktop and I made an account with the username MAM122. Below are steps I followed and did on Windows Powershell:
 * Make sure that docker desktop is open
-* Specificy the path you want to link the container to: `cd "C:\Users\matea\BCB420\Projects"`
+* Specify the path you want to link the container to: `cd "C:\Users\matea\BCB420\Projects"`
 * Write the docker run statement (I changed "(pwd)" to {PWD} since I am using Windows): 
 >`docker run -e PASSWORD=changeit  -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024. `
 * Note that there are no quotation marks around {PWD}! 
