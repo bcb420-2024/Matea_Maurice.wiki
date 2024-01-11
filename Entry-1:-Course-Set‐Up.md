@@ -14,20 +14,35 @@ Date Finished:
 ## Procedure 
 
 **Using Wiki on GitHub**
-I submitted an issue and was added to the BCB420 repository: [https://github.com/bcb420-2024/Matea_Maurice.git](https://github.com/bcb420-2024/Matea_Maurice.git). I then began working on my first wiki journal entry and got comfortable with how to use wiki. To edit the current page you are on, click "edit" and to make a new page, click "new page".
+I submitted an issue and was added to the BCB420 repository: [https://github.com/bcb420-2024/Matea_Maurice.git](https://github.com/bcb420-2024/Matea_Maurice.git). I began working on my first wiki journal entry and got comfortable with how to use wiki. To edit the current page you are on, click "edit" and to make a new page, you can click on "new page".
 
 **Learning about Docker**
-This lecture I learned about Docker. It is provides a controlled environment, so if you are running your code on two different computers using docker, you won't run into the issue of your code working on one device and not the other. This helps with reproducibility if you are sharing your pipeline with others for them to use. In addition, if you change the dockerfile and add in a new package, then you can see if your results are still as expected. If they have changed due to the new package you installed, you can still retrieve the older version of your pipeline. Therefore, docker is useful to mitigate the issues that arise with having to install new updates and versions of R. 
+This lecture I learned about Docker. It provides a controlled environment, so if you are running your code on two different computers using docker, you won't run into the issue of your code working on one device but not on the other. This helps with reproducibility if you are sharing your pipeline with others for them to use. In addition, if you change the dockerfile and add in a new package, then you can see if your results are still as expected. If they have changed due to the new package you installed, you can still retrieve the older version of your pipeline. Therefore, docker is useful to mitigate the issues that arise with having to install new updates and versions of R. 
 
 **Setting up Docker**
-After learning about the importance of Docker, I set up the application on my computer. I installed docker desktop and I made an account with the username MAM122. Since I am using Windows, I changed (pwd) to {PWD} to make the container in docker: docker run -e PASSWORD=changeit  -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024. Note that there are no quotation marks around {PWD}! I opened docker desktop, then in Windows Powershell (command line) I typed in cd [path] and replaced path with the path to the directory I will keep all my code for BCB420. Then, I pasted that line of code(docker run [...]) and successfully created the container in docker. A pop-up did appear and I just clicked allow access to all. 
+After learning about the importance of Docker, I set up the application on my computer. I installed docker desktop and I made an account with the username MAM122. Below are steps I followed and did on Windows Powershell:
+* Make sure that docker desktop is open
+* Specificy the path you want to link the container to: `cd "C:\Users\matea\BCB420\Projects"`
+* Write the docker run statement (I changed "(pwd)" to {PWD} since I am using Windows): 
+>`docker run -e PASSWORD=changeit  -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024. `
+* Note that there are no quotation marks around {PWD}! 
+* I successfully created the new container and image from the bcb420 Dockerfile
+* Make sure that the container is running, then open Chrome and search `__localhost:8787__`
 
-I opened chrome and typed localhost:8787. I found that there were no files under projects. I also found that the tag for the container was Winter 2022 not Winter 2024. I deleted the contained for Winter 2022, and made the container for Winter 2024. However, I could not access the container using localhost:8787 on Chrome. I got this error: `docker: Error response from daemon: driver failed programming external connectivity on endpoint angry_feynman (b79a6bc98f192966874caf90f40447373962e1d9c9e4183c78d804ab80e6da9a): Bind for 0.0.0.0:8787 failed: port is already allocated.` This means that port 8787 was already in use which was odd since I deleted that container. However, I tried the same command but changed 8787:8787 to 8790:8787. 
+I followed the tutorial during the lecture: 
+* I saved an edited test.rmd file in projects in the Rstudio file browser
+* I opened a new Windows powershell tab and wrote: `docker ps` to get the id of my container (you can also do `docker container ls`)
+* Stopped the container `docker stop ID` (note: there was no need to write 'container' after docker)
+* Started the container again: `docker start ID`
+* I opened `localhost:8787` and my edited test.rmd file was still in projects
 
-
-
-Notes: To stop the container, go onto powershell, type docker container ls, then docker container stop ID
-
+When setting up docker I ran into the following issues and found out the following useful tips:
+* There were no files under projects which I realized is because we only will see files if we have files in the folder we made on our local hard drive since we are mapping that path to the container
+* If you need to delete a container, stop the container then write `docker container prune`
+* One error I got was: `docker: Error response from daemon: driver failed programming external connectivity on endpoint angry_feynman (b79a6bc98f192966874caf90f40447373962e1d9c9e4183c78d804ab80e6da9a): Bind for 0.0.0.0:8787 failed: port is already allocated.` This means that port 8787 was already in use which was odd since I deleted that container. Free up the container by running the prune command above
+* You can make a new container by changing 8787:8787 to 8790:8787 (i.e., by changing the first 8787 number to another random number)
+* You can add `-d` after docker run: `docker run -d -e [...]` to be able to type more on the powershell after making the container instead of having to open a new powershell tab
+* You do not have to use docker to make your Rnotebooks but make sure it compiles with docker and that the professor can run it. If you save your R files in the folder you mapped the container to then they will all be in that projects folder 
 
 ## Conclusion and Future Directions
 
