@@ -11,4 +11,4 @@ Device type: Windows
 [https://github.com/bcb420-2024/Matea_Maurice.git](https://github.com/bcb420-2024/Matea_Maurice.git)
 
 ## Journal Entries
-[Entry 1: Course set-up](https://github.com/bcb420-2024/Matea_Maurice/wiki/Entry-1:-Course-Set%E2%80%90Up)
+[Entry 1: Course and Docker Set-Up](https://github.com/bcb420-2024/Matea_Maurice/wiki/Entry-1:-Course-and-Docker-Set%E2%80%90Up)
