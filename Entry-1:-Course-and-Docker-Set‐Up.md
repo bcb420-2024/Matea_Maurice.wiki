@@ -46,8 +46,13 @@ When setting up docker I ran into the following issues and noted the following u
 * One error I got was: `docker: Error response from daemon: driver failed programming external connectivity on endpoint angry_feynman (b79a6bc98f192966874caf90f40447373962e1d9c9e4183c78d804ab80e6da9a): Bind for 0.0.0.0:8787 failed: port is already allocated.` This means that port 8787 was already in use. You can free up the container by running the docker container prune command above.
 * You can make a new container by changing 8787:8787 to 8790:8787 (i.e., by changing the first 8787 number to another random number)
 * You can add `-d` after docker run: `docker run -d -e [...]` to be able to type more on the powershell after making the container instead of having to open a new powershell tab
-* You do not have to use docker to make your Rnotebooks but make sure it compiles with docker and that the professor can run it. If you save your R files in the folder you mapped the container to then they will all be in that projects folder 
+* You do not have to use docker to make your R notebooks but make sure it compiles with docker and that Prof. Isserlin can run it. If you save your R files in the folder you mapped the container to then they will all be in the projects folder on the Rstudio file browser.
 
-## Conclusion and Future Directions
+## Conclusion 
 
-I was able to successfully create a new image and container from the bcb420 Dockerfile. I was excited to learn about Docker because it is important to use for the reproducibility of code. Next, I will be going through the R basics refresher and the assigned articles.
+I was able to successfully create a new image and container from the bcb420 Dockerfile. I was excited to learn about Docker because it is important to use for the reproducibility of code. 
+
+# Future Directions
+
+[ ] Go through the R basics refresher and General Course Prep
+[ ] Read through the assigned articles.
