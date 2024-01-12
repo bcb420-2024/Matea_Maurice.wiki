@@ -28,6 +28,7 @@ After learning about the importance of Docker, I set up the application on my co
 * Note that there are no quotation marks around {PWD}! 
 * I successfully created the new container and image from the bcb420 Dockerfile
 * Make sure that the container is running, then open Chrome and search **localhost:8787**
+* I logged into Rstudio using: rstudio as the username and changeit as the password
 
 I followed the tutorial during the lecture: 
 * I saved an edited test.rmd file in projects in the Rstudio file browser
