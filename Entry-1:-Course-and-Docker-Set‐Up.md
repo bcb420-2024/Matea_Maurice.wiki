@@ -52,7 +52,7 @@ When setting up docker I ran into the following issues and noted the following u
 
 I was able to successfully create a new image and container from the bcb420 Dockerfile. I was excited to learn about Docker because it is important to use for the reproducibility of code. 
 
-# Future Directions
+## Future Directions
 
-[ ] Go through the R basics refresher and General Course Prep
-[ ] Read through the assigned articles.
+- [ ] Go through the R basics refresher and General Course Prep
+- [ ] Read through the assigned articles.
