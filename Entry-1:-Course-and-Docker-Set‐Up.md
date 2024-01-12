@@ -43,7 +43,7 @@ I followed the tutorial during the lecture:
 When setting up docker I ran into the following issues and noted the following useful tips:
 * There were no files under projects which I realized is because we only will see files if we have files in the folder we made on our local hard drive since we are mapping that path to the container
 * If you need to delete a container, stop the container then write `docker container prune`
-* One error I got was: `docker: Error response from daemon: driver failed programming external connectivity on endpoint angry_feynman (b79a6bc98f192966874caf90f40447373962e1d9c9e4183c78d804ab80e6da9a): Bind for 0.0.0.0:8787 failed: port is already allocated.` This means that port 8787 was already in use. You can free up the container by running the prune command above.
+* One error I got was: `docker: Error response from daemon: driver failed programming external connectivity on endpoint angry_feynman (b79a6bc98f192966874caf90f40447373962e1d9c9e4183c78d804ab80e6da9a): Bind for 0.0.0.0:8787 failed: port is already allocated.` This means that port 8787 was already in use. You can free up the container by running the docker container prune command above.
 * You can make a new container by changing 8787:8787 to 8790:8787 (i.e., by changing the first 8787 number to another random number)
 * You can add `-d` after docker run: `docker run -d -e [...]` to be able to type more on the powershell after making the container instead of having to open a new powershell tab
 * You do not have to use docker to make your Rnotebooks but make sure it compiles with docker and that the professor can run it. If you save your R files in the folder you mapped the container to then they will all be in that projects folder 
