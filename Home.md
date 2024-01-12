@@ -13,3 +13,5 @@ Device type: Windows
 ## Journal Entries
 [Entry 1: Course and Docker Set-Up](https://github.com/bcb420-2024/Matea_Maurice/wiki/Entry-1:-Course-and-Docker-Set%E2%80%90Up)
 
+# License
+This work is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
