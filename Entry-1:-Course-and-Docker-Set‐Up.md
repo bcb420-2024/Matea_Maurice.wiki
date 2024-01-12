@@ -1,6 +1,6 @@
 # Objective
 
-My objective is to set up my GitHub and Docker accounts for BCB420. I will also be going through the assigned papers and general course preparation.
+My objective is to set up my GitHub and Docker accounts for BCB420. 
 
 ## Timeline
 Estimated time to complete: Two days
