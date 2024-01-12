@@ -14,12 +14,15 @@ Date Finished: January 10th, 2024
 ## Procedure 
 
 **Using Wiki on GitHub**
+
 I submitted an issue and was added to the BCB420 repository: [https://github.com/bcb420-2024/Matea_Maurice.git](https://github.com/bcb420-2024/Matea_Maurice.git). I began working on my first wiki journal entry and got comfortable with how to use wiki. To edit the current page you are on, click "edit" and to make a new page, you can click on "new page".
 
 **Learning about Docker**
+
 This lecture I learned about Docker. It provides a controlled environment, so if you are running your code on two different computers using docker, you won't run into the issue of your code working on one device but not on the other. This helps with reproducibility if you are sharing your pipeline with others for them to use. In addition, if you change the dockerfile and add in a new package, then you can see if your results are still as expected. If they have changed due to the new package you installed, you can still retrieve the older version of your pipeline. Therefore, docker is useful to mitigate the issues that arise with having to install new updates and versions of R. 
 
 **Setting up Docker**
+
 After learning about the importance of Docker, I set up the application on my computer. I installed docker desktop and I made an account with the username MAM122. Below are steps I followed and did on Windows Powershell:
 * Make sure that docker desktop is open
 * Specify the path you want to link the container to: `cd "C:\Users\matea\BCB420\Projects"`
