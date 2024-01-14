@@ -6,6 +6,10 @@ My GitHub username: MAM122
 
 Device type: Windows 
 
+## BCB420 Repository Link 
+
+[https://github.com/bcb420-2024/Matea_Maurice](https://github.com/bcb420-2024/Matea_Maurice)
+
 ## Journal Entries
 [Entry 1: Course and Docker Set-Up](https://github.com/bcb420-2024/Matea_Maurice/wiki/Entry-1:-Course-and-Docker-Set%E2%80%90Up)
 
